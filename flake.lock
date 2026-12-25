@@ -15,16 +15,15 @@
         "tmux-sessionizer": "tmux-sessionizer"
       },
       "locked": {
-        "lastModified": 1798156767,
-        "narHash": "sha256-tHmrO8DENNkQA1t/duZahH3FJsDuKaWXUHk7SSf2aq0=",
+        "lastModified": 1798159094,
+        "narHash": "sha256-A2pySH7OkRTgGKddM3d9VvyKytGaKhGdAIzVMvObOZg=",
         "owner": "LightJack05",
         "repo": "dotfiles",
-        "rev": "2d8a588af6d5bb2b68477c8c2771aededc7a6d9d",
+        "rev": "fc5779ca5c00094311f94c9a64c0f1bbeb23ad41",
         "type": "github"
       },
       "original": {
         "owner": "LightJack05",
-        "ref": "macos-desktop",
         "repo": "dotfiles",
         "type": "github"
       }
