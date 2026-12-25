@@ -3,8 +3,7 @@
 
     inputs = {
         # User-level config: the macOS home-manager profiles.
-        # TODO: switch to the main branch once the macOS profiles are merged.
-        dotfiles.url = "github:LightJack05/dotfiles/macos-desktop";
+        dotfiles.url = "github:LightJack05/dotfiles";
 
         # Same nixpkgs and home-manager as the dotfiles, so system and user
         # level are always built from one package set.
